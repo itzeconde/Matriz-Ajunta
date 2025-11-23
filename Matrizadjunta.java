@@ -56,7 +56,7 @@ public class Matrizadjunta {
             return;
         }
         
-        // Mostrar original y adjunta
+        // Mostrar adjunta
         mostrarMatriz(matriz, "Matriz original:");
         double[][] adjunta = calcularAdjunta(matriz);
         mostrarMatriz(adjunta, "Matriz adjunta:");
